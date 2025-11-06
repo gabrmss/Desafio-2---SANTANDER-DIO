@@ -1,0 +1,37 @@
+Reflexão sobre Defesa, Prevenção e Proteção contra Malware
+
+Este resumo apresenta boas práticas para fortalecer a segurança digital diante de ameaças como ransomware e keyloggers, com base na simulação realizada.
+
+1. Antivírus e Antimalware
+
+Utilize soluções atualizadas, preferencialmente com detecção comportamental e EDR.
+
+Faça varreduras regulares e mantenha o sistema sempre atualizado.
+
+2. Firewalls
+
+Configure e monitore firewalls locais e de rede.
+
+Bloqueie conexões não autorizadas e registre atividades suspeitas.
+
+3. Isolamento e Sandboxing
+
+Teste arquivos e programas desconhecidos em ambientes isolados (VMs, sandbox).
+
+Desative macros e segmente a rede para evitar propagação de malware.
+
+4. Conscientização do Usuário
+
+Promova treinamentos e simulações de phishing.
+
+Incentive práticas seguras, como desconfiar de links e mídias externas.
+
+5. Políticas e Boas Práticas
+
+Mantenha backups offline, use MFA e restrinja privilégios de acesso.
+
+Monitore sistemas e responda rapidamente a comportamentos anômalos.
+
+Conclusão
+
+A segurança eficaz depende da integração entre tecnologia, processos e educação. Nenhuma ferramenta isolada é suficiente a defesa deve ser contínua, preventiva e colaborativa.
